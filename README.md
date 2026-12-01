@@ -14,7 +14,7 @@ Proje kapsamında iş mantığı (`core`) ile kesişen ilgiler (`aspect`) birbir
   * Kovaryans matrisi, özdeğer/özvektör ayrışımı ve PCA boyut indirgeme modülü (`PcaAnalyzer.java`)
   * 2D PCA saçılım grafiği oluşturma ve dışa aktarma modülü (`PcaVisualizer.java`)
   * Uçtan uca uygulama akışı ve AOP doğrulama senaryosu (`Main.java`)
-* **Şeyma Nur Eke**
+* **Şeymanur Eke**
   * İşlem adımlarının loglanması ve merkezi hata yakalama katmanı (`LoggingAndErrorAspect.java`)
   * Veri doğrulama ve parametre bütünlüğü kontrolleri (`ValidationAspect.java`)
   * Metot çağrılarının zamanlama ölçümü ve performans metrikleri katmanı (`MonitoringAspect.java`)
